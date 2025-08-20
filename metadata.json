@@ -1,0 +1,19 @@
+{
+  "url": "https://rtk.fitquesthub.com/preclick?clickid=689f4bcf9123ba2fc965ca04&rtkck=1755270096",
+  "timestamp": "2025-08-17 14:45:54",
+  "capture_method": "realtime_snapshot_v2",
+  "total_duration": 89.30029535293579,
+  "resources_discovered": 311,
+  "resources_downloaded": 53,
+  "download_total_size": 3580250,
+  "network_requests": 311,
+  "failed_requests": 69,
+  "console_messages": 251,
+  "html_size": 79452,
+  "download_success_rate": 17.041800643086816,
+  "realtime_features": {
+    "path_mappings": 53,
+    "immediate_downloads": 53,
+    "filter_tracking_pixels": true
+  }
+}
